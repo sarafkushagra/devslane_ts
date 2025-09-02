@@ -1,7 +1,7 @@
 import { memo } from 'react';
 import type { FC } from 'react';
 import { useDispatch } from 'react-redux';
-import { sadCountIncrement } from '../Actions';
+import { sadCountIncrement } from '../actions';
 
 type SadIncrementProps = {};
 

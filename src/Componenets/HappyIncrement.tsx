@@ -1,7 +1,7 @@
 import { memo } from 'react';
 import type { FC } from 'react';
 import { useDispatch } from 'react-redux';
-import { happyCountIncrement } from '../Actions';
+import { happyCountIncrement } from '../actions';
 
 type HappyIncrementProps = {};
 
